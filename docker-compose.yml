@@ -1,0 +1,14 @@
+services:
+  telegram-bot:
+    build: .
+    container_name: telegram-auto-reply-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      DATABASE_PATH: /app/data/bot.db
+      LOG_FILE: /app/logs/bot.log
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs

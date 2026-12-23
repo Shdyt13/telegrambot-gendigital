@@ -1,0 +1,147 @@
+{
+  "default_response": "Terima kasih atas pesan Anda. Saat ini saya belum menemukan jawaban otomatis yang pas untuk pertanyaan tersebut.\n\nSilakan pilih menu di bawah ini untuk melihat layanan kami, memulai konsultasi gratis, atau terhubung langsung dengan tim Gendigital.id.",
+  "rules": [
+    {
+      "rule_name": "pricing",
+      "category": "promo_konsultasi",
+      "priority": 105,
+      "is_active": true,
+      "keywords": [
+        "harga",
+        "biaya",
+        "tarif",
+        "price",
+        "pricelist",
+        "berapa harganya",
+        "penawaran",
+        "promo",
+        "konsultasi",
+        "gratis",
+        "diskusi"
+      ],
+      "response_text": "<b>Konsultasi &amp; Informasi Estimasi Biaya</b>\n\nDi <b>Gendigital.id</b>, estimasi biaya dan ruang lingkup disesuaikan dengan kebutuhan proyek Anda agar tetap tepat guna.\n\nSaat ini tersedia <b>Konsultasi &amp; Diskusi Sistem Gratis</b> tanpa biaya awal untuk pelaku usaha, instansi, mahasiswa/riset, komunitas, maupun umum.\n\nSilakan tekan tombol <b>Mulai Konsultasi Gratis</b> di bawah atau ketik /menu untuk mulai berdiskusi."
+    },
+    {
+      "rule_name": "product",
+      "category": "layanan",
+      "priority": 95,
+      "is_active": true,
+      "keywords": [
+        "layanan",
+        "produk",
+        "jasa",
+        "web app",
+        "website",
+        "pwa",
+        "ocr",
+        "computer vision",
+        "otomasi",
+        "docker",
+        "aplikasi",
+        "katalog",
+        "fitur"
+      ],
+      "response_text": "<b>Layanan Gendigital.id — Solusi Aplikasi Digital</b>\n\nKami membantu berbagai kalangan (pelaku usaha, instansi, mahasiswa/riset, komunitas, hingga umum) melalui 3 pilar utama:\n\n• <b>Web App, Website &amp; PWA</b> — sistem web responsif &amp; manajemen internal.\n• <b>AI &amp; Computer Vision (OCR)</b> — pengolahan citra, ekstraksi dokumen, dan analitik cerdas.\n• <b>Otomasi Sistem</b> — notifikasi WhatsApp, laporan PDF otomatis, bot, hingga Docker.\n\nGunakan tombol di bawah untuk melihat portofolio atau memulai konsultasi gratis."
+    },
+    {
+      "rule_name": "portfolio",
+      "category": "portofolio",
+      "priority": 90,
+      "is_active": true,
+      "keywords": [
+        "portofolio",
+        "portfolio",
+        "proyek",
+        "project",
+        "contoh",
+        "hpp",
+        "inventory",
+        "sipadu",
+        "benan"
+      ],
+      "response_text": "<b>Portofolio Proyek Gendigital.id</b>\n\nBeberapa proyek yang telah kami kembangkan antara lain:\n• <b>HPP &amp; Pricing Smart</b> (Produk resmi)\n• <b>Smart Inventory Management</b> (Produk resmi)\n• <b>Sistem Monitoring Toko</b>\n• <b>Comparative OCR Analysis</b>\n• <b>SIPADU</b> (Sistem Pengaduan Masyarakat)\n• <b>Benan Island Resort Booking</b> (Prototipe)\n\nTekan tombol <b>Portofolio Proyek</b> di menu untuk melihat tautan lengkapnya."
+    },
+    {
+      "rule_name": "hours",
+      "category": "faq_alur",
+      "priority": 85,
+      "is_active": true,
+      "keywords": [
+        "jam buka",
+        "jam operasional",
+        "buka jam berapa",
+        "jadwal",
+        "operasional",
+        "cara kerja",
+        "alur",
+        "faq",
+        "proses"
+      ],
+      "response_text": "<b>FAQ &amp; Jam Operasional</b>\n\n• <b>Alur Kerja:</b> Diskusi kebutuhan (gratis) → Perancangan konsep → Pengembangan bertahap → Uji coba &amp; serah terima.\n• <b>Jam Operasional Tim:</b> 08.00–20.00 WIB.\n\nPesan atau formulir konsultasi di luar jam operasional tetap tercatat dan akan ditindaklanjuti oleh tim kami."
+    },
+    {
+      "rule_name": "contact",
+      "category": "kontak_website",
+      "priority": 80,
+      "is_active": true,
+      "keywords": [
+        "admin",
+        "kontak",
+        "cs",
+        "customer service",
+        "hubungi",
+        "website",
+        "situs",
+        "link",
+        "telegram"
+      ],
+      "response_text": "<b>Kontak Resmi Gendigital.id</b>\n\n• Website: https://gendigital-web.gendigital-id.workers.dev/\n• Telegram Tim: https://t.me/gendigital_id\n\nAnda juga bisa menekan tombol <b>Bicara dengan Tim</b> di menu untuk langsung terhubung dengan tim kami di chat ini."
+    },
+    {
+      "rule_name": "privacy",
+      "category": "privasi_data",
+      "priority": 75,
+      "is_active": true,
+      "keywords": [
+        "privasi",
+        "hapus data",
+        "hapusdata",
+        "data saya",
+        "keamanan data"
+      ],
+      "response_text": "<b>Privasi &amp; Penghapusan Data</b>\n\nRiwayat interaksi Anda digunakan semata-mata untuk membantu pelayanan dan tindak lanjut konsultasi di Gendigital.id.\n\nJika Anda ingin mengajukan penghapusan data percakapan, silakan kirim perintah /hapusdata."
+    },
+    {
+      "rule_name": "greeting",
+      "category": "sapaan",
+      "priority": 50,
+      "is_active": true,
+      "keywords": [
+        "halo",
+        "hai",
+        "hi",
+        "hello",
+        "selamat pagi",
+        "selamat siang",
+        "selamat sore",
+        "selamat malam",
+        "assalamualaikum"
+      ],
+      "response_text": "Halo juga! Selamat datang di <b>Gendigital.id — Solusi Aplikasi Digital</b>.\n\nAda yang bisa saya bantu hari ini? Anda bisa langsung menuliskan pertanyaan atau memilih menu di bawah ini."
+    },
+    {
+      "rule_name": "thanks",
+      "category": "apresiasi",
+      "priority": 40,
+      "is_active": true,
+      "keywords": [
+        "terima kasih",
+        "makasih",
+        "thanks",
+        "thank you",
+        "thx"
+      ],
+      "response_text": "Sama-sama, senang bisa membantu! Jika ada kebutuhan lain di kemudian hari, silakan ketik /menu kapan saja."
+    }
+  ]
+}
