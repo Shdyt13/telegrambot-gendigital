@@ -2,6 +2,11 @@
 .env
 .env.local
 .env.*.local
+worker/.secrets*
+worker/.dev.vars
+worker/node_modules/
+worker/.cf/
+worker/.wrangler/
 
 # Python virtual environments
 venv/
